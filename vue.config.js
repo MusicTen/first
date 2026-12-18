@@ -26,7 +26,7 @@ function resolve(dir) {
 module.exports = {
   pages: getEntry('./src/pages/**?/*.html'),
   devServer: {
-    index: 'index.html'
+    devMiddleware: { index: 'index.html' }
   },
   productionSourceMap: false, // 生产环境是否生成 sourceMap 文件
   parallel: require('os').cpus().length > 1,
